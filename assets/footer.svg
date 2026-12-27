@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-labelledby="t d">
+<title id="t">Thanks for stopping by</title>
+<desc id="d">Closing banner: let&#x27;s build something great together.</desc>
+<defs><style>
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'Cascadia Code',Consolas,'SF Mono',Menlo,'Liberation Mono',monospace}
+.fu{animation:fu .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fi{animation:fi 1s ease both}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.pop{animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.draw{animation:draw 1.8s cubic-bezier(.6,0,.3,1) .2s both}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1222"/><stop offset="1" stop-color="#0F2747"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.06"/></pattern><clipPath id="cardclip"><rect width="1000" height="160" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cardclip)"><rect width="1000" height="160" fill="url(#bgg)"/><rect width="1000" height="160" fill="url(#dots)"/><path d="M0 118 Q62.5 106 125.0 118 T250 118 T375 118 T500 118 T625 118 T750 118 T875 118 T1000 118 T1125 118 T1250 118 L1250 160 L0 160 Z" fill="#2F81F7" fill-opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 0" to="-250 0" dur="9s" repeatCount="indefinite"/></path><path d="M0 128 Q62.5 118 125.0 128 T250 128 T375 128 T500 128 T625 128 T750 128 T875 128 T1000 128 T1125 128 T1250 128 L1250 160 L0 160 Z" fill="#22D3EE" fill-opacity="0.14"><animateTransform attributeName="transform" type="translate" from="0 0" to="-250 0" dur="6.5s" repeatCount="indefinite"/></path><path d="M0 138 Q62.5 129 125.0 138 T250 138 T375 138 T500 138 T625 138 T750 138 T875 138 T1000 138 T1125 138 T1250 138 L1250 160 L0 160 Z" fill="#58A6FF" fill-opacity="0.22"><animateTransform attributeName="transform" type="translate" from="0 0" to="-250 0" dur="5s" repeatCount="indefinite"/></path></g><rect x="0.5" y="0.5" width="999" height="159" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/><g class="fu" style="animation-delay:.1s"><text x="500.0" y="62.0" class="sans" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" textLength="312.7" lengthAdjust="spacing">Thanks for stopping by.</text></g><g class="fu" style="animation-delay:.3s"><text x="500.0" y="93.0" class="sans" font-size="16" font-weight="400" fill="#C9D1D9" text-anchor="middle" textLength="261.7" lengthAdjust="spacing">Let’s build something great together.</text></g>
+</svg>

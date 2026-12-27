@@ -1,185 +1,131 @@
-<div align="center">
-  <img src="./assets/landing.gif" align="center" style="width: 1000px; max-width: 100%;" />
-</div>
-
-<h1 align="center">
-  Hi, I'm Sami Alshami 
-  <img src="./assets/hello.gif" height="30" />
-</h1>
+<a href="https://sami-alshami.vercel.app">
+  <img src="./assets/hero.svg" alt="Sami Alshami · Software Engineer, Full-Stack · Next.js, React, TypeScript, Node.js · Sakaka, Saudi Arabia, open to relocation" width="100%" />
+</a>
 
 <p align="center">
-  <strong>Software Engineer · Frontend Developer</strong><br/>
-  React • Next.js • TypeScript
+  <a href="https://sami-alshami.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B1F3A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1LjMgMTUuMyAwIDAgMSAwIDIwTTEyIDJhMTUuMyAxNS4zIDAgMCAwIDAgMjAiLz48L3N2Zz4%3D" /></a>
+  <a href="https://www.linkedin.com/in/sami-alshamii"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" /></a>
+  <a href="mailto:alshamiisami@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<h3 align="center">
-  Connect with me 
-  <img src="./assets/Handshake.gif" height="28px" />
-</h3>
+## About me
+
+I'm a software engineer with 3 years of experience taking web products from idea to launch with **Next.js, React, TypeScript, and Node.js**.
+
+At **Sama Taxi**, a Saudi ride-hailing company, I build the systems that protect revenue and cut manual work: e-invoicing, fleet management, and fraud prevention. Before that, at Smart Nano Soft, I delivered **15+ websites, online stores, and marketplaces** for clients in Saudi Arabia, Oman, Yemen, and Kenya.
+
+- 🌱 Growing into **Java and Spring Boot** (Spring Data JPA, Spring Security)
+- 🛠️ Next up: a full-stack store with a Spring Boot API and a Next.js frontend
+- 🗣️ Arabic (native) · English (professional) · Turkish (fluent)
+
+## Experience
+
+<img src="./assets/timeline.svg" alt="Career timeline: B.Sc. Software Engineering 2020–2024 · APPTECH Systems internship 2023 · Smart Nano Soft 2024–2026 · Sama Taxi since July 2026 · next: Spring Boot + Next.js" width="100%" />
+
+<details open>
+<summary><b>Software Engineer (Full-Stack)</b> · Sama Taxi · <i>Jul 2026 – Present · Sakaka, Saudi Arabia</i></summary>
+
+- Uncovered a coupon and referral fraud scheme in which users and drivers used foreign numbers and fake accounts to run fake trips, and shut it down with safeguards that prevent it from recurring
+- Fixed a fare calculation flaw in extended trips using percentage or capped coupons, stopping losses the company was absorbing on those trips
+- Built an invoicing system that pulls trips automatically and issues ZATCA-compliant e-invoices via Daftra
+- Built the Fleet module for company vehicles assigned to drivers: each driver's trips and performance, subscriptions, commission rates, and support for multiple fleets
+- Automated driver activation by extracting data from IDs, driving licenses, vehicle registrations, and other documents
+- Replaced manual competitor price checks with an Android app that collects prices for all cities twice a day
+- Developed RESTful APIs and React/TypeScript screens for payouts, complaints, and WhatsApp messaging
+
+</details>
+
+<details>
+<summary><b>Frontend Developer</b> · Smart Nano Soft · <i>Jan 2024 – Jun 2026 · Remote</i></summary>
+
+- Delivered 15+ websites, online stores, and marketplaces with Next.js, React, and TypeScript for clients in Saudi Arabia, Oman, Yemen, and Kenya, most bilingual with RTL support and all with light and dark themes
+- Modernized outdated build methods with a reusable code base, giving each site its own design identity
+- Built each site from idea and design to deployment and SEO, covering everything except the backend
+- Reviewed progress with clients on several projects, explained design choices, and adopted their feedback
+
+</details>
+
+<details>
+<summary><b>Full-Stack Web Developer (Internship)</b> · APPTECH Systems · <i>May 2023 – Sep 2023 · Istanbul, Türkiye</i></summary>
+
+- Built full-stack features for a marketplace admin system with React, Node.js, Express.js, and MongoDB
+- Designed and built REST APIs secured with JWT authentication, together with their MongoDB data models
+
+</details>
+
+## Featured projects
 
 <p align="center">
-  <a href="https://linkedin.com/in/sami-alshamii" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" style="margin: 0 8px;" />
-  </a>
-  <a href="https://www.sololearn.com/profile/30166597" target="_blank">
-    <img src="https://blob.sololearn.com/avatars/sololearn.png" height="30" style="margin: 0 8px;" />
-  </a>
-  <a href="https://leetcode.com/Sami_Alshami/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" style="margin: 0 8px;" />
-  </a>
-  <a href="https://www.hackerrank.com/Sami_M?hr_r=1" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="30" style="margin: 0 8px;" />
-  </a>
-  <a href="https://www.instagram.com/sami90sm/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" style="margin: 0 8px;" />
-  </a>
-  <a href="mailto:alshamiisami@gmail.com" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" height="30" style="margin: 0 8px;" />
-  </a>
-  <a href="https://sami-alshami.vercel.app" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/50/000000/domain.png" height="30" style="margin: 0 8px;" />
-  </a>
+  <a href="https://mustajer.net"><img src="./assets/project-mustajer.svg" alt="Mustajer: bilingual rental marketplace in Oman. 45 pages, 1,200+ tests, SSR with caching" width="49%" /></a>
+  <a href="https://royalfurniture.com.sa"><img src="./assets/project-royal.svg" alt="Royal Furniture: bilingual e-commerce store in Saudi Arabia. CI/CD with automatic rollback, first response 3.7 s to 140 ms" width="49%" /></a>
 </p>
+<p align="center">
+  <img src="./assets/project-questlearn.svg" alt="QuestLearn: AI information extraction from video, audio, and PDF files with RAG. Graduation project, team of 2" width="49%" />
+  <a href="https://github.com/Sami-M99/Samsun-Istanbul-Predicting-Rental-Prices"><img src="./assets/project-rental.svg" alt="Rental Price Prediction: machine learning on Samsun and Istanbul listings, best R² 0.69" width="49%" /></a>
+</p>
+
+<details>
+<summary><b>Mustajer</b> · what I built</summary>
+
+- Built the frontend of a bilingual marketplace for buying, selling, and renting: 45 pages including search, store pages, dashboards, adding and editing products, and creating new stores
+- Rendered pages on the server (SSR) with caching, so they load fast and search engines can index them
+- Wrote 1,200+ unit and end-to-end tests (Vitest, Playwright) that run in CI with lint and type checks
+
+Live at [mustajer.net](https://mustajer.net) · source is private (client project)
+
+</details>
+
+<details>
+<summary><b>Royal Furniture</b> · what I built</summary>
+
+- Built a bilingual storefront (catalog, cart, checkout, accounts), reusable as a template for new stores
+- Set up a CI/CD pipeline with tests and Lighthouse checks, zero-downtime deployment, and automatic rollback if a health check fails
+- Cut the first server response after deployment from up to 3.7 s to about 140 ms by warming the cache
+
+Live at [royalfurniture.com.sa](https://royalfurniture.com.sa) · source is private (client project)
+
+</details>
+
+<details>
+<summary><b>QuestLearn</b> · what I built</summary>
+
+- Co-developed, in a team of 2, a platform that extracts content from video, audio, and PDF files and answers questions about it
+- Applied retrieval-augmented generation (RAG) with OpenAI embeddings and MongoDB Atlas vector search
+
+Stack: React, Node.js, Express.js, MongoDB Atlas, LangChain, OpenAI API, FFmpeg
+
+</details>
+
+<details>
+<summary><b>Rental Price Prediction</b> · what I built</summary>
+
+- Scraped and cleaned rental listings for Samsun and Istanbul, then compared Linear Regression, Random Forest, and Gradient Boosting models
+- Evaluated the models with RMSE and R²; the best reached R² 0.69 (Gradient Boosting, Istanbul)
+
+[Source code on GitHub](https://github.com/Sami-M99/Samsun-Istanbul-Predicting-Rental-Prices)
+
+</details>
+
+**More live websites:** [rosa-ke.com](https://rosa-ke.com) (flower shop, Kenya) · [smart-nano.vercel.app](https://smart-nano.vercel.app) (Smart Nano Soft website)
+
+## Tech stack
+
+<img src="./assets/stack.svg" alt="Languages: JavaScript, TypeScript, Java, C#, Python, HTML5, CSS. Frontend: React, Next.js, Redux Toolkit, React Query, Zustand, Tailwind CSS. Backend: Node.js, Express.js, Spring Boot, Spring Data JPA, Spring Security, JWT. Databases: PostgreSQL, MySQL, MongoDB, SQL Server, Prisma, Entity Framework. Testing and DevOps: Vitest, Playwright, GitHub Actions, Docker, Vercel, Sentry. AI and data: OpenAI API, LangChain, Pandas, scikit-learn. Tools: Git, Figma, Claude Code." width="100%" />
+
+## Education & certificates
+
+🎓 **B.Sc. in Software Engineering** · Samsun University, Türkiye · 2020 – 2024 · GPA 3.26 / 4.00, Graduated with Honors
+
+- 🏆 **AI Training Hackathon**, part of a Guinness World Record with 14,075 participants · Kanz & Ministry of Human Resources and Social Development · 2026
+- 📜 **Master Spring Framework, Spring Boot, REST APIs, JPA & Security** (37 hours) · Udemy · 2026
+- 📜 **The Ultimate React Course: React, Next.js & Redux** (84 hours) · Udemy · 2026
+- 📜 **Introduction to Cybersecurity** · Cisco Networking Academy · 2023
+- 📜 **Advanced Algorithms and Data Structures** · BTK Akademi · 2022
+
+<br />
+
+<img src="./assets/footer.svg" alt="Thanks for stopping by. Let's build something great together." width="100%" />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sami-m99&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="mailto:alshamiisami@gmail.com">alshamiisami@gmail.com</a> · <a href="https://www.linkedin.com/in/sami-alshamii">LinkedIn</a> · <a href="https://sami-alshami.vercel.app">Portfolio</a>
 </p>
-
----
-
-## 🚀 About Me
-
-Software Engineer with **2+ years** of hands-on experience building production-ready web applications.  
-Delivered **20+ projects** for clients across **Oman, Saudi Arabia, Kenya, and Yemen** — specializing in **React, Next.js, and TypeScript**.
-
-- 🏆 Consistently achieved **90+ Lighthouse scores** across production applications
-- ⚡ Improved web performance achieving up to **40% faster load times**
-- 🏗️ Built scalable UI architectures that reduced development effort by **30%**
-- 🌍 Delivered solutions for international clients across **4 countries**
-- 📚 Currently expanding into **full-stack development** and backend systems
-
----
-
-## 💻 Technical Skills
-
-### Frontend
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat&logo=redux&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-### Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-
-### Performance & Architecture
-`SSR` `CSR` `PWA` `Core Web Vitals` `SEO Optimization` `Code Splitting` `Lazy Loading` `Caching Strategies`
-
-### Other Languages & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sami-m99&show_icons=true&locale=en&layout=compact" alt="Top languages" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api?username=sami-m99&show_icons=true&theme=default&locale=en" alt="Sami's GitHub stats" height="180" />
-</div>
-
----
-
-## 🔥 Selected Projects
-
-### 🏢 [Mustajer – Rental Platform · *Oman*](https://mustajer.net/)
-> **Next.js · TypeScript · Tailwind CSS · React Query · shadcn/ui**
-
-Scalable rental marketplace with 50+ dynamic pages, multilingual support (AR/EN), and a complete reusable design system.
-- ✅ Implemented SSR & CSR strategies for performance and SEO
-- ✅ Applied structured SEO (metadata, schema markup, sitemap)
-- ✅ Built fully responsive interface across all devices
-
----
-
-### 🌸 [Rosa-ke – E-Commerce · *Kenya*](https://rosa-ke.com/)
-> **Next.js · TypeScript · Tailwind CSS · React Query**
-
-Full e-commerce frontend with product search, filtering, cart, and payment API integration.
-- ✅ Optimized performance via caching and lazy loading
-- ✅ Integrated third-party payment and product APIs
-- ✅ Delivered user-friendly, responsive UI
-
----
-
-### 🧼 [Clean Touch – Corporate Website · *Saudi Arabia*](https://cleantouch.com.sa/)
-> **Next.js · TypeScript · Tailwind CSS**
-
-Corporate services and blog platform with contact form validation and optimized SEO.
-- ✅ Improved Lighthouse performance scores significantly
-- ✅ Built scalable and maintainable component architecture
-
----
-
-### 🛠 [Tyseir – Marketplace · *Yemen*](https://tyseir-test-v1.vercel.app/home)
-> **Next.js · TypeScript · Tailwind CSS**
-
-Multi-category marketplace with advanced filtering, multilingual support (AR/EN), and scalable navigation.
-- ✅ Improved SEO structure and metadata handling
-- ✅ Designed scalable product and category system
-
----
-
-### 🎓 AI Multimedia Extraction – Graduation Project
-> **Python · React · REST APIs · AI**
-
-System for processing videos, audio, PDFs, and documents with structured data extraction pipelines.
-- ✅ Designed and built the full frontend UI
-- ✅ Integrated frontend with AI backend services
-
----
-
-### 📊 [Rental Price Prediction – ML Project](https://github.com/Sami-M99/Samsun-Istanbul-Predicting-Rental-Prices)
-> **Python · scikit-learn · Pandas**
-
-Machine learning models for real estate price prediction.
-- ✅ Collected data via web scraping
-- ✅ Trained and evaluated models based on property features
-- ✅ Visualized performance metrics
-
----
-
-<p align="center">
-  <img src="./assets/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
-
-<p align="center">
-  <img src="./assets/JS.webp" width="80" />
-  <img src="./assets/python.webp" width="80" />
-  <img src="./assets/react.webp" width="80" />
-  <img src="./assets/github.webp" width="80" />
-  <img src="./assets/VS.webp" width="80" />
-</p>
-
----
-
-<div align="center">
-  <i>Let’s build something amazing together. Open to opportunities!</i>
-  <br />
-  📧 <strong>alshamiisami@gmail.com</strong> | 🔗 <a href="https://linkedin.com/in/sami-alshamii">LinkedIn</a> | 🌐 <a href="https://sami-alshami.vercel.app">Portfolio</a>
-</div>
