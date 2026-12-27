@@ -25,13 +25,12 @@ At **Sama Taxi**, a Saudi ride-hailing company, I build the systems that protect
 <details open>
 <summary><b>Software Engineer (Full-Stack)</b> · Sama Taxi · <i>Jul 2026 – Present · Sakaka, Saudi Arabia</i></summary>
 
-- Uncovered a coupon and referral fraud scheme in which users and drivers used foreign numbers and fake accounts to run fake trips, and shut it down with safeguards that prevent it from recurring
-- Fixed a fare calculation flaw in extended trips using percentage or capped coupons, stopping losses the company was absorbing on those trips
-- Built an invoicing system that pulls trips automatically and issues ZATCA-compliant e-invoices via Daftra
-- Built the Fleet module for company vehicles assigned to drivers: each driver's trips and performance, subscriptions, commission rates, and support for multiple fleets
+- Developed an automated invoicing system that retrieves trip data and issues ZATCA-compliant e-invoices through Daftra
+- Built the Fleet module for company vehicles assigned to drivers, covering trips, driver performance, subscriptions, commission rates, and multi-fleet management
 - Automated driver activation by extracting data from IDs, driving licenses, vehicle registrations, and other documents
-- Replaced manual competitor price checks with an Android app that collects prices for all cities twice a day
-- Developed RESTful APIs and React/TypeScript screens for payouts, complaints, and WhatsApp messaging
+- Built safeguards against fake accounts and trips in the coupon and referral programs
+- Improved fare calculation for extended trips with percentage-based and capped coupons
+- Developed RESTful APIs and React/TypeScript interfaces for payouts, complaints, and WhatsApp messaging
 
 </details>
 
